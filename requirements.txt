@@ -1,0 +1,4 @@
+PySide2==5.13.2
+pandas
+numpy
+scikit-learn
